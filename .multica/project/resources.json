@@ -1,0 +1,13 @@
+{
+  "project_id": "91c89f6e-672f-45ea-8c9e-270977436b71",
+  "project_title": "Improve yourself",
+  "resources": [
+    {
+      "id": "d97550f9-fd7d-4c57-9728-03feb8676274",
+      "resource_type": "github_repo",
+      "resource_ref": {
+        "url": "https://github.com/BearTDK6/nodejs.git"
+      }
+    }
+  ]
+}
